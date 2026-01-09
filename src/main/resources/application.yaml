@@ -1,0 +1,6 @@
+ktor:
+    application:
+        modules:
+            - me.dmadouros.ApplicationKt.module
+    deployment:
+        port: 9090
