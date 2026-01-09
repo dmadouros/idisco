@@ -17,6 +17,9 @@ dependencies {
 
     implementation(libs.logback.classic)
 
+    implementation(project("components:pa-status"))
+    implementation(project("components:eligibility"))
+
     testImplementation(libs.ktor.server.test.host)
     testImplementation(libs.kotlin.test.junit)
 }
